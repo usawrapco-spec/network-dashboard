@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T09:13:43-08:00",
-  "generated_at_pt": "Sat Nov 28, 2026, 9:13 AM PT",
+  "generated_at": "2026-11-28T18:14:04-08:00",
+  "generated_at_pt": "Sat Nov 28, 2026, 6:14 PM PT",
   "timezone": "America/Los_Angeles",
   "notes": {
     "YouTube": "Views and likes via yt-dlp. Comment counts are shown when YouTube exposes them; otherwise n/a.",
@@ -162,21 +162,21 @@
     }
   ],
   "totals": {
-    "posts": 53,
+    "posts": 54,
     "stories": 2,
     "group_shares": 2,
-    "views": 2850,
+    "views": 2876,
     "likes": 20,
     "comments": 14,
     "shares": 0,
-    "views_known": 38,
+    "views_known": 39,
     "likes_known": 25,
     "by_brand": {
       "USA Wrap Co": {
         "posts": 20,
         "stories": 2,
         "group_shares": 2,
-        "views": 191,
+        "views": 193,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -198,7 +198,7 @@
         "posts": 7,
         "stories": 0,
         "group_shares": 0,
-        "views": 70,
+        "views": 71,
         "likes": 0,
         "comments": 3,
         "shares": 0,
@@ -228,14 +228,14 @@
         "likes_known": 0
       },
       "Map Desk Places": {
-        "posts": 7,
+        "posts": 8,
         "stories": 0,
         "group_shares": 0,
-        "views": 944,
+        "views": 967,
         "likes": 8,
         "comments": 5,
         "shares": 0,
-        "views_known": 7,
+        "views_known": 8,
         "likes_known": 7
       },
       "Quint Valley News": {
@@ -266,7 +266,7 @@
         "posts": 19,
         "stories": 0,
         "group_shares": 0,
-        "views": 219,
+        "views": 222,
         "likes": 0,
         "comments": 10,
         "shares": 0,
@@ -274,14 +274,14 @@
         "likes_known": 19
       },
       "YouTube": {
-        "posts": 16,
+        "posts": 17,
         "stories": 0,
         "group_shares": 0,
-        "views": 2418,
+        "views": 2441,
         "likes": 20,
         "comments": 4,
         "shares": 0,
-        "views_known": 16,
+        "views_known": 17,
         "likes_known": 6
       },
       "Google Business": {
@@ -323,7 +323,7 @@
         "posts": 20,
         "stories": 2,
         "group_shares": 2,
-        "views": 191,
+        "views": 193,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -331,14 +331,14 @@
         "likes_known": 11
       },
       "Map Desk": {
-        "posts": 26,
+        "posts": 27,
         "stories": 0,
         "group_shares": 0,
-        "views": 2659,
+        "views": 2683,
         "likes": 20,
         "comments": 14,
         "shares": 0,
-        "views_known": 26,
+        "views_known": 27,
         "likes_known": 14
       },
       "DekWave": {
@@ -397,7 +397,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 4,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -421,7 +421,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 9,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -445,7 +445,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -469,7 +469,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 5,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -488,12 +488,12 @@
       "title": "Off-grid ready. Overland camper wrap that protects the paint on the backroads. Wrapped by USA Wrap Co. Call .",
       "link": "https://x.com/usawrapco/status/2126126205581893686",
       "kind": "post",
-      "views": 12,
+      "views": 14,
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "impressions": 12,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "impressions": 14,
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -517,7 +517,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -541,7 +541,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -565,7 +565,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -589,7 +589,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -613,7 +613,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -632,12 +632,12 @@
       "title": "Cairo Ring Road tanker fire, November 25, 2026: Fuel tanker fire kills at least 30. AI-narrated \u00b7 Two-source check. #MapDeskWorld",
       "link": "https://x.com/MapDeskNews/status/2125724506635526210",
       "kind": "post",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 2,
       "shares": 0,
-      "impressions": 6,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "impressions": 7,
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -661,7 +661,7 @@
       "comments": 3,
       "shares": 0,
       "impressions": 8,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -685,7 +685,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 15,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -709,7 +709,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 4,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -733,7 +733,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 9,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -759,7 +759,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "none",
       "stats_note": "Google Business posts have no public URL. Stats are n/a."
     },
@@ -785,7 +785,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "none",
       "stats_note": "Google Business posts have no public URL. Stats are n/a."
     },
@@ -809,7 +809,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -833,7 +833,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -857,7 +857,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 11,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -876,12 +876,12 @@
       "title": "Near Snoqualmie Pass, hunt quartz legally + more | Map Desk Places",
       "link": "https://youtube.com/shorts/h0LhxNM-_3Y",
       "kind": "post",
-      "views": 183,
+      "views": 184,
       "likes": 5,
       "comments": 1,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -900,12 +900,12 @@
       "title": "A hike-in soak on Idaho public land + more | Map Desk Places",
       "link": "https://youtube.com/shorts/ztr5UFvdXWk",
       "kind": "post",
-      "views": 424,
+      "views": 425,
       "likes": 1,
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -921,7 +921,7 @@
       "family": "Map Desk",
       "network": "news",
       "platform": "YouTube",
-      "title": "Pan for gold where the Gold Rush began + more | Map Desk Places",
+      "title": "post",
       "link": "https://youtube.com/shorts/9blV7hHzzD8",
       "kind": "post",
       "views": 179,
@@ -931,7 +931,7 @@
       "impressions": null,
       "last_updated": "2026-11-28T09:13:43-08:00",
       "stats_source": "yt-dlp",
-      "stats_note": null
+      "stats_note": "Using last known stats; live fetch via yt-dlp failed"
     },
     {
       "id": "https://youtube.com/shorts/opHINEX-5ZY",
@@ -953,7 +953,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -977,7 +977,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1001,7 +1001,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1025,7 +1025,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 5,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1049,7 +1049,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 6,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1073,7 +1073,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 73,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1097,7 +1097,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": "Views from the public Reel page; likes, comments, and shares are n/a without a Facebook login"
     },
@@ -1193,7 +1193,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": "Views from the public Reel page; likes, comments, and shares are n/a without a Facebook login"
     },
@@ -1217,7 +1217,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1241,7 +1241,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 6,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1266,7 +1266,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "none",
       "stats_note": "Group share stats are n/a unless a public count is available."
     },
@@ -1290,7 +1290,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": "Views from the public Reel page; likes, comments, and shares are n/a without a Facebook login"
     },
@@ -1362,7 +1362,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1632,7 +1632,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 18,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1657,7 +1657,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "none",
       "stats_note": "Group share stats are n/a unless a public count is available."
     },
@@ -1681,7 +1681,7 @@
       "comments": 1,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1707,7 +1707,7 @@
       "impressions": null,
       "last_updated": "2026-11-28T09:13:43-08:00",
       "stats_source": "yt-dlp",
-      "stats_note": null
+      "stats_note": "Using last known stats; live fetch via yt-dlp failed"
     },
     {
       "id": "https://youtube.com/shorts/lfQIhvAnZEU",
@@ -1729,7 +1729,31 @@
       "comments": 1,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
+      "stats_source": "yt-dlp",
+      "stats_note": null
+    },
+    {
+      "id": "https://youtube.com/shorts/bhLvS1snj5o",
+      "episode": null,
+      "plan_id": null,
+      "group_id": "map-desk:show-caves-you-can-walk-into-in-america:undated",
+      "date": "",
+      "time_pt": "",
+      "datetime_pt": null,
+      "brand": "Map Desk Places",
+      "family": "Map Desk",
+      "network": "news",
+      "platform": "YouTube",
+      "title": "Show Caves You Can Walk Into in America: Mammoth, Carlsbad & Wind Cave | Map Desk Places",
+      "link": "https://youtube.com/shorts/bhLvS1snj5o",
+      "kind": "post",
+      "views": 10,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "impressions": null,
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1748,12 +1772,12 @@
       "title": "Where You Can Dig for Real Diamonds in America | Map Desk Places",
       "link": "https://youtube.com/shorts/1Y4LJCinwYU",
       "kind": "post",
-      "views": 133,
+      "views": 144,
       "likes": 1,
       "comments": 1,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-28T09:13:43-08:00",
+      "last_updated": "2026-11-28T18:14:04-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     }
@@ -5941,11 +5965,169 @@
       },
       "youtube_subscribers": 2,
       "x_followers": 0
+    },
+    {
+      "at": "2026-11-28T18:14:04-08:00",
+      "label": "Sat Nov 28, 2026, 6:14 PM PT",
+      "views": 2876,
+      "likes": 20,
+      "comments": 14,
+      "shares": 0,
+      "posts": 54,
+      "by_brand": {
+        "USA Wrap Co": {
+          "posts": 20,
+          "stories": 2,
+          "group_shares": 2,
+          "views": 193,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 12,
+          "likes_known": 11
+        },
+        "Map Desk": {
+          "posts": 5,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 339,
+          "likes": 2,
+          "comments": 5,
+          "shares": 0,
+          "views_known": 5,
+          "likes_known": 2
+        },
+        "Map Desk World": {
+          "posts": 7,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 71,
+          "likes": 0,
+          "comments": 3,
+          "shares": 0,
+          "views_known": 7,
+          "likes_known": 2
+        },
+        "Map Desk Money": {
+          "posts": 7,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 1306,
+          "likes": 10,
+          "comments": 1,
+          "shares": 0,
+          "views_known": 7,
+          "likes_known": 3
+        },
+        "DekWave": {
+          "posts": 5,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        },
+        "Map Desk Places": {
+          "posts": 8,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 967,
+          "likes": 8,
+          "comments": 5,
+          "shares": 0,
+          "views_known": 8,
+          "likes_known": 7
+        },
+        "Quint Valley News": {
+          "posts": 1,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        },
+        "Harbor News": {
+          "posts": 1,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        }
+      },
+      "by_platform": {
+        "X": {
+          "posts": 19,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 222,
+          "likes": 0,
+          "comments": 10,
+          "shares": 0,
+          "views_known": 19,
+          "likes_known": 19
+        },
+        "YouTube": {
+          "posts": 17,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 2441,
+          "likes": 20,
+          "comments": 4,
+          "shares": 0,
+          "views_known": 17,
+          "likes_known": 6
+        },
+        "Google Business": {
+          "posts": 2,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        },
+        "Facebook": {
+          "posts": 11,
+          "stories": 1,
+          "group_shares": 2,
+          "views": 213,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 3,
+          "likes_known": 0
+        },
+        "Instagram": {
+          "posts": 5,
+          "stories": 1,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        }
+      },
+      "youtube_subscribers": 2,
+      "x_followers": 0
     }
   ],
   "scheduled": {
-    "generated_at": "2026-11-28T09:13:43.145522-08:00",
-    "generated_at_pt": "2026-11-28 9:13 AM PT",
+    "generated_at": "2026-11-28T18:14:04.628406-08:00",
+    "generated_at_pt": "2026-11-28 6:14 PM PT",
     "timezone": "America/Los_Angeles",
     "items": [
       {
