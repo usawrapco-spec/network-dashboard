@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T09:05:11-08:00",
-  "generated_at_pt": "Sun Nov 29, 2026, 9:05 AM PT",
+  "generated_at": "2026-11-29T18:11:30-08:00",
+  "generated_at_pt": "Sun Nov 29, 2026, 6:11 PM PT",
   "timezone": "America/Los_Angeles",
   "notes": {
     "YouTube": "Views and likes via yt-dlp. Comment counts are shown when YouTube exposes them; otherwise n/a.",
@@ -165,7 +165,7 @@
     "posts": 54,
     "stories": 2,
     "group_shares": 2,
-    "views": 2948,
+    "views": 2952,
     "likes": 20,
     "comments": 14,
     "shares": 0,
@@ -231,7 +231,7 @@
         "posts": 8,
         "stories": 0,
         "group_shares": 0,
-        "views": 1038,
+        "views": 1042,
         "likes": 8,
         "comments": 5,
         "shares": 0,
@@ -277,7 +277,7 @@
         "posts": 17,
         "stories": 0,
         "group_shares": 0,
-        "views": 2512,
+        "views": 2516,
         "likes": 20,
         "comments": 4,
         "shares": 0,
@@ -334,7 +334,7 @@
         "posts": 27,
         "stories": 0,
         "group_shares": 0,
-        "views": 2754,
+        "views": 2758,
         "likes": 20,
         "comments": 14,
         "shares": 0,
@@ -397,7 +397,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 4,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -421,7 +421,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 9,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -445,7 +445,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -469,7 +469,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 5,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -493,7 +493,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 14,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -517,7 +517,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -541,7 +541,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -565,7 +565,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -591,7 +591,7 @@
       "impressions": null,
       "last_updated": "2026-11-29T09:05:11-08:00",
       "stats_source": "yt-dlp",
-      "stats_note": null
+      "stats_note": "Using last known stats; live fetch via yt-dlp failed"
     },
     {
       "id": "https://youtube.com/shorts/IqgPSNlmp80",
@@ -613,7 +613,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -637,7 +637,7 @@
       "comments": 2,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -661,7 +661,7 @@
       "comments": 3,
       "shares": 0,
       "impressions": 8,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -685,7 +685,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 16,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -709,7 +709,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 4,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -733,7 +733,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 9,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -759,7 +759,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "none",
       "stats_note": "Google Business posts have no public URL. Stats are n/a."
     },
@@ -785,7 +785,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "none",
       "stats_note": "Google Business posts have no public URL. Stats are n/a."
     },
@@ -809,7 +809,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -833,7 +833,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 7,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -857,7 +857,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 11,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -881,7 +881,7 @@
       "comments": 1,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -905,7 +905,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -929,7 +929,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -945,7 +945,7 @@
       "family": "Map Desk",
       "network": "news",
       "platform": "YouTube",
-      "title": "China flies its first foreign astronaut + more | Map Desk World",
+      "title": "Map Desk World daily briefing",
       "link": "https://youtube.com/shorts/opHINEX-5ZY",
       "kind": "post",
       "views": 0,
@@ -955,7 +955,7 @@
       "impressions": null,
       "last_updated": "2026-11-29T09:05:11-08:00",
       "stats_source": "yt-dlp",
-      "stats_note": null
+      "stats_note": "Using last known stats; live fetch via yt-dlp failed"
     },
     {
       "id": "https://youtube.com/shorts/me3d7y4yYhU",
@@ -977,7 +977,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1001,7 +1001,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1025,7 +1025,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 5,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1049,7 +1049,7 @@
       "comments": 1,
       "shares": 0,
       "impressions": 6,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1073,7 +1073,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 73,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1097,7 +1097,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": "Views from the public Reel page; likes, comments, and shares are n/a without a Facebook login"
     },
@@ -1193,7 +1193,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": "Views from the public Reel page; likes, comments, and shares are n/a without a Facebook login"
     },
@@ -1209,7 +1209,7 @@
       "family": "Map Desk",
       "network": "news",
       "platform": "YouTube",
-      "title": "Factory fire in Indonesia kills at least 26 + more | Map Desk World",
+      "title": "Map Desk World daily briefing",
       "link": "https://youtube.com/shorts/z-xnstT_rBU",
       "kind": "post",
       "views": 5,
@@ -1219,7 +1219,7 @@
       "impressions": null,
       "last_updated": "2026-11-29T09:05:11-08:00",
       "stats_source": "yt-dlp",
-      "stats_note": null
+      "stats_note": "Using last known stats; live fetch via yt-dlp failed"
     },
     {
       "id": "https://x.com/MapDeskNews/status/2125345967398638074",
@@ -1241,7 +1241,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 6,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1266,7 +1266,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "none",
       "stats_note": "Group share stats are n/a unless a public count is available."
     },
@@ -1290,7 +1290,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": "Views from the public Reel page; likes, comments, and shares are n/a without a Facebook login"
     },
@@ -1362,7 +1362,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1632,7 +1632,7 @@
       "comments": 0,
       "shares": 0,
       "impressions": 18,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "fxtwitter",
       "stats_note": null
     },
@@ -1657,7 +1657,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "none",
       "stats_note": "Group share stats are n/a unless a public count is available."
     },
@@ -1681,7 +1681,7 @@
       "comments": 1,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1705,7 +1705,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1729,7 +1729,7 @@
       "comments": 1,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1753,7 +1753,7 @@
       "comments": null,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     },
@@ -1772,12 +1772,12 @@
       "title": "Where You Can Dig for Real Diamonds in America | Map Desk Places",
       "link": "https://youtube.com/shorts/1Y4LJCinwYU",
       "kind": "post",
-      "views": 214,
+      "views": 218,
       "likes": 1,
       "comments": 1,
       "shares": null,
       "impressions": null,
-      "last_updated": "2026-11-29T09:05:11-08:00",
+      "last_updated": "2026-11-29T18:11:30-08:00",
       "stats_source": "yt-dlp",
       "stats_note": null
     }
@@ -6439,11 +6439,169 @@
       },
       "youtube_subscribers": 2,
       "x_followers": 0
+    },
+    {
+      "at": "2026-11-29T18:11:30-08:00",
+      "label": "Sun Nov 29, 2026, 6:11 PM PT",
+      "views": 2952,
+      "likes": 20,
+      "comments": 14,
+      "shares": 0,
+      "posts": 54,
+      "by_brand": {
+        "USA Wrap Co": {
+          "posts": 20,
+          "stories": 2,
+          "group_shares": 2,
+          "views": 194,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 12,
+          "likes_known": 11
+        },
+        "Map Desk": {
+          "posts": 5,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 339,
+          "likes": 2,
+          "comments": 5,
+          "shares": 0,
+          "views_known": 5,
+          "likes_known": 2
+        },
+        "Map Desk World": {
+          "posts": 7,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 71,
+          "likes": 0,
+          "comments": 3,
+          "shares": 0,
+          "views_known": 7,
+          "likes_known": 2
+        },
+        "Map Desk Money": {
+          "posts": 7,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 1306,
+          "likes": 10,
+          "comments": 1,
+          "shares": 0,
+          "views_known": 7,
+          "likes_known": 3
+        },
+        "DekWave": {
+          "posts": 5,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        },
+        "Map Desk Places": {
+          "posts": 8,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 1042,
+          "likes": 8,
+          "comments": 5,
+          "shares": 0,
+          "views_known": 8,
+          "likes_known": 7
+        },
+        "Quint Valley News": {
+          "posts": 1,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        },
+        "Harbor News": {
+          "posts": 1,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        }
+      },
+      "by_platform": {
+        "X": {
+          "posts": 19,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 223,
+          "likes": 0,
+          "comments": 10,
+          "shares": 0,
+          "views_known": 19,
+          "likes_known": 19
+        },
+        "YouTube": {
+          "posts": 17,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 2516,
+          "likes": 20,
+          "comments": 4,
+          "shares": 0,
+          "views_known": 17,
+          "likes_known": 6
+        },
+        "Google Business": {
+          "posts": 2,
+          "stories": 0,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        },
+        "Facebook": {
+          "posts": 11,
+          "stories": 1,
+          "group_shares": 2,
+          "views": 213,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 3,
+          "likes_known": 0
+        },
+        "Instagram": {
+          "posts": 5,
+          "stories": 1,
+          "group_shares": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "views_known": 0,
+          "likes_known": 0
+        }
+      },
+      "youtube_subscribers": 2,
+      "x_followers": 0
     }
   ],
   "scheduled": {
-    "generated_at": "2026-11-29T09:05:11.231354-08:00",
-    "generated_at_pt": "2026-11-29 9:05 AM PT",
+    "generated_at": "2026-11-29T18:11:30.474670-08:00",
+    "generated_at_pt": "2026-11-29 6:11 PM PT",
     "timezone": "America/Los_Angeles",
     "items": [
       {
